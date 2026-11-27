@@ -1,0 +1,24 @@
+{
+  "name": "gst-bill-kit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fonts": "node scripts/get-fonts.mjs",
+    "build": "tsx src/build.tsx"
+  },
+  "dependencies": {
+    "@hyper-elements/react": "0.5.2",
+    "@react-pdf/renderer": "^4.9.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "satori": "0.33.5"
+  },
+  "devDependencies": {
+    "@hyper-elements/cli": "latest",
+    "@types/node": "^24.0.0",
+    "@types/react": "^18.3.3",
+    "tsx": "^4.20.5",
+    "typescript": "^5.6.3"
+  }
+}
